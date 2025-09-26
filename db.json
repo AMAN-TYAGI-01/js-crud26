@@ -1,0 +1,39 @@
+{
+  "Practice": [
+    {
+      "name": "aman",
+      "age": 23,
+      "city": "sehore",
+      "fees": 4999,
+      "id": "c5f5"
+    },
+    {
+      "id": "202b",
+      "name": "author1",
+      "age": "33",
+      "city": "sehor",
+      "fees": "11"
+    },
+    {
+      "id": "0e90",
+      "name": "lovekush",
+      "age": "3",
+      "city": "bhopal",
+      "fees": "090"
+    },
+    {
+      "id": "4e74",
+      "name": "lovekush",
+      "age": "3",
+      "city": "bhopal",
+      "fees": "3"
+    },
+    {
+      "id": "624a",
+      "name": "aman tyagi ",
+      "age": "3",
+      "city": "bhopal",
+      "fees": "3"
+    }
+  ]
+}
